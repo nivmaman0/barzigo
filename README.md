@@ -16,9 +16,9 @@ BarziGo עוזר למטופלים, למבקרים ולאנשי צוות להגי
 
 | | |
 |---|---|
-| 🗺️ **הדמו** | https://nivpro9.github.io/barzigo/ |
-| 📱 **דוגמה: הגעה מהודעת SMS של זימון תור** | https://nivpro9.github.io/barzigo/#sms-eye |
-| 📋 **כלי המיפוי לאיסוף נתונים מהשטח** (לעורכים בלבד) | https://nivpro9.github.io/barzigo/mapping.html |
+| 🗺️ **הדמו** | https://nivmaman0.github.io/barzigo/ |
+| 📱 **דוגמה: הגעה מהודעת SMS של זימון תור** | https://nivmaman0.github.io/barzigo/#sms-eye |
+| 📋 **כלי המיפוי לאיסוף נתונים מהשטח** (לעורכים בלבד) | https://nivmaman0.github.io/barzigo/mapping.html |
 
 ## מה אפשר לעשות
 
